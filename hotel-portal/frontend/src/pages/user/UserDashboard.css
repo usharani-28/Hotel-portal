@@ -1,0 +1,173 @@
+/* =========================
+   USER DASHBOARD
+========================= */
+
+.user-dashboard {
+  padding: 20px;
+}
+
+/* Welcome Banner */
+
+.user-banner {
+  background: linear-gradient(135deg, #198754, #20c997);
+  color: white;
+  border-radius: 20px;
+  padding: 30px;
+  margin-bottom: 25px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.user-banner h2 {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.user-banner p {
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+/* Dashboard Cards */
+
+.user-card {
+  border: none;
+  border-radius: 18px;
+  padding: 25px;
+  color: white;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.user-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.user-card h4 {
+  margin-top: 10px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.user-card p {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+/* Card Colors */
+
+.card-checkin {
+  background: linear-gradient(135deg, #0d6efd, #0a58ca);
+}
+
+.card-history {
+  background: linear-gradient(135deg, #6f42c1, #5a32a3);
+}
+
+.card-invoice {
+  background: linear-gradient(135deg, #fd7e14, #e36414);
+}
+
+.card-checkout {
+  background: linear-gradient(135deg, #dc3545, #b02a37);
+}
+
+/* Icons */
+
+.dashboard-icon {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+/* Quick Actions */
+
+.quick-actions {
+  margin-top: 30px;
+}
+
+.quick-actions .btn {
+  min-width: 180px;
+  margin: 8px;
+  border-radius: 10px;
+  font-weight: 600;
+  padding: 12px;
+  transition: 0.3s;
+}
+
+.quick-actions .btn:hover {
+  transform: scale(1.05);
+}
+
+/* Statistics Section */
+
+.stats-box {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  margin-top: 25px;
+  box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.stats-box h5 {
+  color: #0d6efd;
+  font-weight: bold;
+}
+
+.stats-number {
+  font-size: 35px;
+  font-weight: bold;
+  color: #198754;
+}
+
+/* Activity Section */
+
+.activity-card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  margin-top: 25px;
+  box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.activity-card h5 {
+  color: #0d6efd;
+  margin-bottom: 15px;
+}
+
+.activity-card ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.activity-card li {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.activity-card li:last-child {
+  border-bottom: none;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .user-banner h2 {
+    font-size: 24px;
+  }
+
+  .dashboard-icon {
+    font-size: 40px;
+  }
+
+  .user-card {
+    margin-bottom: 15px;
+  }
+
+  .quick-actions .btn {
+    width: 100%;
+  }
+
+}
